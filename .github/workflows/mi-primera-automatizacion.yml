@@ -1,0 +1,20 @@
+
+name: Robot de Saludo LV
+
+on:
+    push:
+        branches:
+            - main
+
+jobs:
+    saludar-equipo:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Descargar el código del repositorio
+              uses: actions/checkout@v4
+
+            - name: Ejecutar un saludo en la terminal del servidor
+              run: |
+                echo "Hola equipo!"
+                echo "Este servidor virtual esta ejecutando mi automatización."
+                ls -la # Listamos los archivos para comprobar el codigo descargado
